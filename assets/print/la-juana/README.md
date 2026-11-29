@@ -2,8 +2,6 @@
 
 # LA JUANA — PRINT FILES
 
-> 🤖 **machine-written** · human edit pending
-
 Artwork by **Tito Torres**. Layout by **Brian Herrera**.
 
 | file | what it is | download |

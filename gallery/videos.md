@@ -6,7 +6,6 @@ permalink: /gallery/videos/
 
 <p class="epk-kicker">video gallery</p>
 
-<p>🤖 <strong>machine-written</strong> · human edit pending</p>
 
 <section class="gallery-vids">
   <header class="gallery-cred">

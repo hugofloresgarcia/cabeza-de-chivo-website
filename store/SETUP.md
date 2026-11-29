@@ -1,7 +1,5 @@
 # Setting up the store
 
-> 🤖 **machine-written** · for agents
-
 The store on `cabezadechivo.com/store` is a static page. It has **no
 backend** — payment is handled by **Stripe Payment Links**, which are free
 to create (Stripe just takes ~2.9% + 30¢ per sale, no monthly fee).

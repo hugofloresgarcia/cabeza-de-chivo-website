@@ -9,8 +9,6 @@ image: /assets/img/store/la-juana-share.jpg
 
 <div id="ascii-border-bottom" class="ascii-shows-border"></div>
 
-<p>🤖 <strong>machine-written</strong> · human edit pending</p>
-
 <p class="store-intro">records &amp; merch, shipped from chicago. also on <a href="https://cabezadechivo.bandcamp.com" target="_blank" rel="noopener">bandcamp</a>. questions? <a href="mailto:cabezadechivo.773@gmail.com">email us</a>.</p>
 
 <div class="store-grid">
