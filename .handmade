@@ -1,0 +1,24 @@
+# .handmade: Hugo's line for this site (2026-11-29). Content is his; layouts and meta are plumbing.
+# Uses gitignore syntax, and the last match wins. Everything is handmade unless un-listed below.
+# Only Hugo edits this file.
+**
+
+# Plumbing: layouts, styles, scripts, build and meta
+!_layouts/**
+!_sass/**
+!assets/css/**
+!assets/js/**
+!scripts/**
+!_config.yml
+!Gemfile
+!Gemfile.lock
+!*.gemspec
+!.gitignore
+!.github/**
+!CNAME
+
+# Includes that are logic or meta, not text (header, footer and epk-content stay his)
+!_includes/analytics.html
+!_includes/photo-carousel.html
+!_includes/shows-past.html
+!_includes/shows-upcoming.html
