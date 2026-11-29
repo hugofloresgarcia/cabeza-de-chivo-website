@@ -6,6 +6,8 @@ permalink: /gallery/photos/
 
 <p class="epk-kicker">photo gallery</p>
 
+<p>🤖 <strong>machine-written</strong> · human edit pending</p>
+
 {% for g in site.data.galleries %}
 {% include photo-carousel.html gallery=g %}
 {% endfor %}

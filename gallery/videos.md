@@ -6,12 +6,10 @@ permalink: /gallery/videos/
 
 <p class="epk-kicker">video gallery</p>
 
-<!-- One video gallery for the whole band. Each videographer gets their own
-     credited block below — to add another, copy a <section class="gallery-vids">. -->
+<p>🤖 <strong>machine-written</strong> · human edit pending</p>
 
 <section class="gallery-vids">
   <header class="gallery-cred">
-    <!-- TODO: add Jimmy Wilson's website/handle, then wrap the name in a link. -->
     <p class="gallery-photographer">video by <span>Jimmy Wilson</span></p>
     <p class="gallery-event">La Juana · live at Thalia Hall + practice space, Chicago</p>
   </header>
